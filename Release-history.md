@@ -1,6 +1,3 @@
-TODO
-
-
 ## UNRELEASED - Contribute with the next version
 
 ## [v0.1.0-beta.1](https://github.com/Dirack/vfsa/compare/master...develop/0.1.0) - 2020-05-25
