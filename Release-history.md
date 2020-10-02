@@ -1,6 +1,10 @@
 ## UNRELEASED - Contribute with the next version
 
-## [v0.1.0-beta.1](https://github.com/Dirack/vfsa/compare/master...develop/0.1.0) - 2020-05-25
+## [v0.1.1-alpha.1](https://github.com/Dirack/creVelocityInversion/compare/v0.1.0-alpha.1...develop/0.1.1) - 2020-10-02
+
+## RELEASED
+
+## [v0.1.0-alpha.1](https://github.com/Dirack/creVelocityInversion/releases/tag/v0.1.0-alpha.1) - 2020-10-02
 
 ### Added
 
@@ -10,4 +14,3 @@
 - Generate simulated diffraction hyperbolas in a loop [0fca09c](https://github.com/Dirack/vfsa/commit/0fca09c)
 - Scratch of the velocity inversion algorithm Resolve [#2](https://github.com/Dirack/vfsa/issues/2) [42c68d5](https://github.com/Dirack/vfsa/commit/42c68d5)
 
-## RELEASED
