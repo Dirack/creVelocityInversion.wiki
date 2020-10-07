@@ -10,15 +10,15 @@
 
 - Function to do the casting of the input parameters [fabed2f](https://github.com/Dirack/creVelocityInversion/commit/fabed2f)
 
-- Tests of the diffmig and diffsimul functions [fabed2f](https://github.com/Dirack/creVelocityInversion/commit/e91349e)
+- Tests of the diffmig and diffsimul functions [e91349e](https://github.com/Dirack/creVelocityInversion/commit/e91349e)
 
-- Establish diffraction Simulation as a function [fabed2f](https://github.com/Dirack/creVelocityInversion/commit/fa5b405)
+- Establish diffraction Simulation as a function [fa5b405](https://github.com/Dirack/creVelocityInversion/commit/fa5b405)
 
 ## Removed
 
-- Remove studying useless examples [fabed2f](https://github.com/Dirack/creVelocityInversion/commit/8a3058c)
+- Remove studying useless examples [8a3058c](https://github.com/Dirack/creVelocityInversion/commit/8a3058c)
 
-- Remove pre and post-stack velocity continuation Flows [fabed2f](https://github.com/Dirack/creVelocityInversion/commit/b933691)
+- Remove pre and post-stack velocity continuation Flows [b933691](https://github.com/Dirack/creVelocityInversion/commit/b933691)
 
 ## [v0.1.0-alpha.1](https://github.com/Dirack/creVelocityInversion/releases/tag/v0.1.0-alpha.1) - 2020-10-02
 
