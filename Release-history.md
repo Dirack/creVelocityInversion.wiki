@@ -8,11 +8,11 @@
 
 ## Added
 
-- Function of input casting fabed2facbcb3ea4dded6e9a2e023a58389cda35
+- Function to do the casting of the input parameters (fabed2f)
 
-- Tests of the diffmig function e91349ed93533b300ba4b91140d5c2c391c25063
+- Tests of the diffmig and diffsimul functions (e91349e)
 
-- Establish diffraction Simulation as a function fa5b40591a168a1227c9efd8040103e48111d6aa
+- Establish diffraction Simulation as a function (fa5b405)
 
 ## Removed
 
