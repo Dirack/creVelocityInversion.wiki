@@ -1,3 +1,5 @@
+http://www.reproducibility.org/RSF/book/tccs/time2depth/paper_html/paper.html
+
 \chapter{OTIMIZAÇÃO GLOBAL DOS PARÂMETROS DO SRC DE AFASTAMENTO NULO COM VERY FAST SIMULATED ANEELING}
 \label{cap3:vfsa}
 
